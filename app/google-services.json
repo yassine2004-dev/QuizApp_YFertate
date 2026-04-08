@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "624472843439",
+    "project_id": "yassinefertate-54b7a",
+    "storage_bucket": "yassinefertate-54b7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624472843439:android:ebc7a95d8d64645d39205a",
+        "android_client_info": {
+          "package_name": "com.example.yassinefertate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb7fRsisykTp1KS4I2HK9KCvhhHVnfnVE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
